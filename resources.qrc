@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/resimler">
+        <file>resimler/1.png</file>
+        <file>resimler/2.png</file>
+        <file>resimler/back.jpg</file>
+    </qresource>
+</RCC>
